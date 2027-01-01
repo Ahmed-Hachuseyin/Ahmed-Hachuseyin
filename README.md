@@ -2,7 +2,7 @@
 <h3 align="center">Programlama alanında kendini geliştiriyor</h3>
 
 
-- 📫 Bana nasıl ulaşabilirsiniz **ahmed.hachuseyin@ogr.sakarya.edu.tr**
+- 📫 Bana nasıl ulaşabilirsiniz **ahmet2002huseiyn@gmail.com**
 
 <h3 align="left">Benimle iletişime geçin:</h3>
 <p align="left">
